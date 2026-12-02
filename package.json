@@ -1,58 +1,58 @@
 {
-    "name": "iobroker.porsche",
-    "version": "0.5.2",
-    "description": "Adapter for myPorsche",
-    "author": {
-        "name": "TA2k",
-        "email": "tombox2020@gmail.com"
-    },
-    "homepage": "https://github.com/TA2k/ioBroker.porsche",
-    "license": "MIT",
-    "keywords": [
-        "porsche",
-        "myporsche"
-    ],
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/TA2k/ioBroker.porsche"
-    },
-    "dependencies": {
-        "@iobroker/adapter-core": "^3.3.2",
-        "axios": "^1.13.2",
-        "http-cookie-agent": "^7.0.3",
-        "json-bigint": "^1.0.0",
-        "json2iob": "^2.6.21",
-        "qs": "^6.14.1",
-        "tough-cookie": "^6.0.0",
-        "uuid": "^13.0.0"
-    },
-    "devDependencies": {
-        "@iobroker/testing": "^5.2.2",
-        "@types/node": "^25.0.9",
-        "eslint": "^9.39.2",
-        "typescript": "~5.9.3"
-    },
-    "main": "main.js",
-    "files": [
-        "admin{,/!(src)/**}/!(tsconfig|tsconfig.*).json",
-        "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
-        "lib/",
-        "www/",
-        "io-package.json",
-        "LICENSE",
-        "main.js"
-    ],
-    "scripts": {
-        "test:js": "mocha --config test/mocharc.custom.json \"{!(node_modules|test)/**/*.test.js,*.test.js,test/**/test!(PackageFiles|Startup).js}\"",
-        "test:package": "mocha test/package --exit",
-        "test:unit": "mocha test/unit --exit",
-        "test:integration": "mocha test/integration --exit",
-        "test": "npm run test:js && npm run test:package",
-        "check": "tsc --noEmit -p tsconfig.check.json",
-        "lint": "eslint"
-    },
-    "bugs": {
-        "url": "https://github.com/TA2k/ioBroker.porsche/issues"
-    },
-    "readmeFilename": "README.md"
+  "name": "iobroker.porsche",
+  "version": "0.5.2",
+  "description": "Adapter for myPorsche",
+  "author": {
+    "name": "TA2k",
+    "email": "tombox2020@gmail.com"
+  },
+  "homepage": "https://github.com/TA2k/ioBroker.porsche",
+  "license": "MIT",
+  "keywords": [
+    "porsche",
+    "myporsche"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TA2k/ioBroker.porsche"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.3.2",
+    "axios": "^1.13.2",
+    "http-cookie-agent": "^7.0.3",
+    "json-bigint": "^1.0.0",
+    "json2iob": "^2.6.21",
+    "qs": "^6.14.1",
+    "tough-cookie": "^6.0.0",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@iobroker/testing": "^6.3.4",
+    "@types/node": "^25.0.9",
+    "eslint": "^9.39.2",
+    "typescript": "~5.9.3"
+  },
+  "main": "main.js",
+  "files": [
+    "admin{,/!(src)/**}/!(tsconfig|tsconfig.*).json",
+    "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
+    "lib/",
+    "www/",
+    "io-package.json",
+    "LICENSE",
+    "main.js"
+  ],
+  "scripts": {
+    "test:js": "mocha --config test/mocharc.custom.json \"{!(node_modules|test)/**/*.test.js,*.test.js,test/**/test!(PackageFiles|Startup).js}\"",
+    "test:package": "mocha test/package --exit",
+    "test:unit": "mocha test/unit --exit",
+    "test:integration": "mocha test/integration --exit",
+    "test": "npm run test:js && npm run test:package",
+    "check": "tsc --noEmit -p tsconfig.check.json",
+    "lint": "eslint"
+  },
+  "bugs": {
+    "url": "https://github.com/TA2k/ioBroker.porsche/issues"
+  },
+  "readmeFilename": "README.md"
 }
