@@ -39,7 +39,8 @@ class Porsche extends utils.Adapter {
     this.userAgent = 'pyporscheconnectapi/0.2.0';
     this.clientId = 'XhygisuebbrqQ80byOuU5VncxLIm8E6H';
     this.xClientId = '41843fb4-691d-4970-85c7-2673e8ecef40';
-    this.redirectUri = 'my-porsche-app://auth0/callback';
+    // Porsche removed my-porsche-app://auth0/callback from the allowed callbacks (Nov 2026)
+    this.redirectUri = 'https://security.porsche.com/auth/en-GB/app/callback';
     this.scope = 'openid profile email offline_access mbb ssodb badge vin dealers cars charging manageCharging plugAndCharge climatisation manageClimatisation pid:user_profile.porscheid:read pid:user_profile.name:read pid:user_profile.vehicles:read pid:user_profile.dealers:read pid:user_profile.emails:read pid:user_profile.phones:read pid:user_profile.addresses:read pid:user_profile.birthdate:read pid:user_profile.locale:read pid:user_profile.legal:read';
   }
 
